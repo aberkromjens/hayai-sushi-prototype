@@ -1,0 +1,30 @@
+{
+  "name": "hayai-sushi-prototype",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Schoolprototype (HvA Smart Media Production, blok Vibe Coding) voor een vernieuwde Hayai Sushi-website. Geen officiële website van Hayai Sushi.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "content:sync": "node scripts/sync-content.mjs",
+    "check:content": "node scripts/check-content.mjs"
+  },
+  "engines": { "node": ">=20.9.0" },
+  "dependencies": {
+    "gsap": "3.15.1",
+    "lucide-react": "1.84.0",
+    "next": "16.4.6",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "4.3.5",
+    "@types/node": "22.20.7",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "tailwindcss": "4.3.5",
+    "typescript": "5.9.3"
+  }
+}

@@ -1,0 +1,959 @@
+{
+  "checkedAt": "2026-11-30",
+  "source": "https://www.hayaisushi.nl/bestellen/{vestiging}",
+  "note": "Acties zoals getoond in het blok 'Acties' op de menukaart per vestiging. Kunnen dagelijks wijzigen.",
+  "deals": {
+    "alkmaar": [
+      {
+        "title": "Surprisebox Actie",
+        "text": "Nu voor maar €47,50 ipv €54,95",
+        "productId": "studenten-surprise-box",
+        "productName": "Studenten surprise box"
+      },
+      {
+        "title": "Uramaki Box C",
+        "text": "€10 korting, tijdelijk van €46,50 voor maar €36,50!",
+        "productId": "uramaki-mix-box-c",
+        "productName": "Uramaki mix box C"
+      },
+      {
+        "title": "Supremebox Actie",
+        "text": "Nu voor maar €39,95 ipv €47,95",
+        "productId": "supreme-box",
+        "productName": "Supreme box"
+      },
+      {
+        "title": "Ebi Sensation Box",
+        "text": "Nu voor maar €54,95 ipv €64,95",
+        "productId": "ebi-sensation-box",
+        "productName": "Ebi Sensation box"
+      },
+      {
+        "title": "Crispy Box actie",
+        "text": "Nu voor maar €29,00 ipv €32,50",
+        "productId": "crispy-box",
+        "productName": "Crispy box"
+      }
+    ],
+    "almere": [
+      {
+        "title": "Surprisebox Actie",
+        "text": "Nu voor maar €47,50 ipv €54,95",
+        "productId": "studenten-surprise-box",
+        "productName": "Studenten surprise box"
+      },
+      {
+        "title": "Uramaki Box C",
+        "text": "€10 korting, tijdelijk van €46,50 voor maar €36,50!",
+        "productId": "uramaki-mix-box-c",
+        "productName": "Uramaki mix box C"
+      },
+      {
+        "title": "Supremebox Actie",
+        "text": "Nu voor maar €39,95 ipv €47,95",
+        "productId": "supreme-box",
+        "productName": "Supreme box"
+      },
+      {
+        "title": "Ebi Sensation Box",
+        "text": "Nu voor maar €54,95 ipv €64,95",
+        "productId": "ebi-sensation-box",
+        "productName": "Ebi Sensation box"
+      },
+      {
+        "title": "Crispy Box actie",
+        "text": "Nu voor maar €29,00 ipv €32,50",
+        "productId": "crispy-box",
+        "productName": "Crispy box"
+      }
+    ],
+    "amsterdam-zuid": [
+      {
+        "title": "Surprisebox Actie",
+        "text": "Nu voor maar €47,50 ipv €54,95",
+        "productId": "studenten-surprise-box",
+        "productName": "Studenten surprise box"
+      },
+      {
+        "title": "Uramaki Box C",
+        "text": "€10 korting, tijdelijk van €46,50 voor maar €36,50!",
+        "productId": "uramaki-mix-box-c",
+        "productName": "Uramaki mix box C"
+      },
+      {
+        "title": "Supremebox Actie",
+        "text": "Nu voor maar €39,95 ipv €47,95",
+        "productId": "supreme-box",
+        "productName": "Supreme box"
+      },
+      {
+        "title": "Ebi Sensation Box",
+        "text": "Nu voor maar €54,95 ipv €64,95",
+        "productId": "ebi-sensation-box",
+        "productName": "Ebi Sensation box"
+      },
+      {
+        "title": "Crispy Box actie",
+        "text": "Nu voor maar €29,00 ipv €32,50",
+        "productId": "crispy-box",
+        "productName": "Crispy box"
+      }
+    ],
+    "amsterdam-west": [
+      {
+        "title": "Surprisebox Actie",
+        "text": "Nu voor maar €47,50 ipv €54,95",
+        "productId": "studenten-surprise-box",
+        "productName": "Studenten surprise box"
+      },
+      {
+        "title": "Uramaki Box C",
+        "text": "€10 korting, tijdelijk van €46,50 voor maar €36,50!",
+        "productId": "uramaki-mix-box-c",
+        "productName": "Uramaki mix box C"
+      },
+      {
+        "title": "Supremebox Actie",
+        "text": "Nu voor maar €39,95 ipv €47,95",
+        "productId": "supreme-box",
+        "productName": "Supreme box"
+      },
+      {
+        "title": "Ebi Sensation Box",
+        "text": "Nu voor maar €54,95 ipv €64,95",
+        "productId": "ebi-sensation-box",
+        "productName": "Ebi Sensation box"
+      },
+      {
+        "title": "Crispy Box actie",
+        "text": "Nu voor maar €29,00 ipv €32,50",
+        "productId": "crispy-box",
+        "productName": "Crispy box"
+      }
+    ],
+    "breda": [
+      {
+        "title": "Surprisebox Actie",
+        "text": "Nu voor maar €47,50 ipv €54,95",
+        "productId": "studenten-surprise-box",
+        "productName": "Studenten surprise box"
+      },
+      {
+        "title": "Uramaki Box C",
+        "text": "€10 korting, tijdelijk van €46,50 voor maar €36,50!",
+        "productId": "uramaki-mix-box-c",
+        "productName": "Uramaki mix box C"
+      },
+      {
+        "title": "Supremebox Actie",
+        "text": "Nu voor maar €39,95 ipv €47,95",
+        "productId": "supreme-box",
+        "productName": "Supreme box"
+      },
+      {
+        "title": "Ebi Sensation Box",
+        "text": "Nu voor maar €54,95 ipv €64,95",
+        "productId": "ebi-sensation-box",
+        "productName": "Ebi Sensation box"
+      },
+      {
+        "title": "Crispy Box actie",
+        "text": "Nu voor maar €29,00 ipv €32,50",
+        "productId": "crispy-box",
+        "productName": "Crispy box"
+      }
+    ],
+    "capelle": [
+      {
+        "title": "Surprisebox Actie",
+        "text": "Nu voor maar €47,50 ipv €54,95",
+        "productId": "studenten-surprise-box",
+        "productName": "Studenten surprise box"
+      },
+      {
+        "title": "Uramaki Box C",
+        "text": "€10 korting, tijdelijk van €46,50 voor maar €36,50!",
+        "productId": "uramaki-mix-box-c",
+        "productName": "Uramaki mix box C"
+      },
+      {
+        "title": "Supremebox Actie",
+        "text": "Nu voor maar €39,95 ipv €47,95",
+        "productId": "supreme-box",
+        "productName": "Supreme box"
+      },
+      {
+        "title": "Ebi Sensation Box",
+        "text": "Nu voor maar €54,95 ipv €64,95",
+        "productId": "ebi-sensation-box",
+        "productName": "Ebi Sensation box"
+      },
+      {
+        "title": "Crispy Box actie",
+        "text": "Nu voor maar €29,00 ipv €32,50",
+        "productId": "crispy-box",
+        "productName": "Crispy box"
+      }
+    ],
+    "delft": [
+      {
+        "title": "Surprisebox Actie",
+        "text": "Nu voor maar €47,50 ipv €54,95",
+        "productId": "studenten-surprise-box",
+        "productName": "Studenten surprise box"
+      },
+      {
+        "title": "Uramaki Box C",
+        "text": "€10 korting, tijdelijk van €46,50 voor maar €36,50!",
+        "productId": "uramaki-mix-box-c",
+        "productName": "Uramaki mix box C"
+      },
+      {
+        "title": "Supremebox Actie",
+        "text": "Nu voor maar €39,95 ipv €47,95",
+        "productId": "supreme-box",
+        "productName": "Supreme box"
+      },
+      {
+        "title": "Ebi Sensation Box",
+        "text": "Nu voor maar €54,95 ipv €64,95",
+        "productId": "ebi-sensation-box",
+        "productName": "Ebi Sensation box"
+      },
+      {
+        "title": "Crispy Box actie",
+        "text": "Nu voor maar €29,00 ipv €32,50",
+        "productId": "crispy-box",
+        "productName": "Crispy box"
+      }
+    ],
+    "denbosch": [
+      {
+        "title": "Surprisebox Actie",
+        "text": "Nu voor maar €47,50 ipv €54,95",
+        "productId": "studenten-surprise-box",
+        "productName": "Studenten surprise box"
+      },
+      {
+        "title": "Uramaki Box C",
+        "text": "€10 korting, tijdelijk van €46,50 voor maar €36,50!",
+        "productId": "uramaki-mix-box-c",
+        "productName": "Uramaki mix box C"
+      },
+      {
+        "title": "Supremebox Actie",
+        "text": "Nu voor maar €39,95 ipv €47,95",
+        "productId": "supreme-box",
+        "productName": "Supreme box"
+      },
+      {
+        "title": "Ebi Sensation Box",
+        "text": "Nu voor maar €54,95 ipv €64,95",
+        "productId": "ebi-sensation-box",
+        "productName": "Ebi Sensation box"
+      },
+      {
+        "title": "Crispy Box actie",
+        "text": "Nu voor maar €29,00 ipv €32,50",
+        "productId": "crispy-box",
+        "productName": "Crispy box"
+      }
+    ],
+    "denhaag": [
+      {
+        "title": "Surprisebox Actie",
+        "text": "Nu voor maar €47,50 ipv €54,95",
+        "productId": "studenten-surprise-box",
+        "productName": "Studenten surprise box"
+      },
+      {
+        "title": "Uramaki Box C",
+        "text": "€10 korting, tijdelijk van €46,50 voor maar €36,50!",
+        "productId": "uramaki-mix-box-c",
+        "productName": "Uramaki mix box C"
+      },
+      {
+        "title": "Supremebox Actie",
+        "text": "Nu voor maar €39,95 ipv €47,95",
+        "productId": "supreme-box",
+        "productName": "Supreme box"
+      },
+      {
+        "title": "Ebi Sensation Box",
+        "text": "Nu voor maar €54,95 ipv €64,95",
+        "productId": "ebi-sensation-box",
+        "productName": "Ebi Sensation box"
+      },
+      {
+        "title": "Crispy Box actie",
+        "text": "Nu voor maar €29,00 ipv €32,50",
+        "productId": "crispy-box",
+        "productName": "Crispy box"
+      }
+    ],
+    "dordrecht": [
+      {
+        "title": "Surprisebox Actie",
+        "text": "Nu voor maar €47,50 ipv €54,95",
+        "productId": "studenten-surprise-box",
+        "productName": "Studenten surprise box"
+      },
+      {
+        "title": "Uramaki Box C",
+        "text": "€10 korting, tijdelijk van €46,50 voor maar €36,50!",
+        "productId": "uramaki-mix-box-c",
+        "productName": "Uramaki mix box C"
+      },
+      {
+        "title": "Supremebox Actie",
+        "text": "Nu voor maar €39,95 ipv €47,95",
+        "productId": "supreme-box",
+        "productName": "Supreme box"
+      },
+      {
+        "title": "Ebi Sensation Box",
+        "text": "Nu voor maar €54,95 ipv €64,95",
+        "productId": "ebi-sensation-box",
+        "productName": "Ebi Sensation box"
+      },
+      {
+        "title": "Crispy Box actie",
+        "text": "Nu voor maar €29,00 ipv €32,50",
+        "productId": "crispy-box",
+        "productName": "Crispy box"
+      }
+    ],
+    "gouda": [
+      {
+        "title": "Surprisebox Actie",
+        "text": "Nu voor maar €47,50 ipv €54,95",
+        "productId": "studenten-surprise-box",
+        "productName": "Studenten surprise box"
+      },
+      {
+        "title": "Uramaki Box C",
+        "text": "€10 korting, tijdelijk van €46,50 voor maar €36,50!",
+        "productId": "uramaki-mix-box-c",
+        "productName": "Uramaki mix box C"
+      },
+      {
+        "title": "Supremebox Actie",
+        "text": "Nu voor maar €39,95 ipv €47,95",
+        "productId": "supreme-box",
+        "productName": "Supreme box"
+      },
+      {
+        "title": "Ebi Sensation Box",
+        "text": "Nu voor maar €54,95 ipv €64,95",
+        "productId": null,
+        "productName": null
+      },
+      {
+        "title": "Crispy Box actie",
+        "text": "Nu voor maar €29,00 ipv €32,50",
+        "productId": "crispy-box",
+        "productName": "Crispy box"
+      },
+      {
+        "title": "Surprisebox Actie",
+        "text": "Nu voor maar €47,50 ipv €54,95",
+        "productId": "studenten-surprise-box",
+        "productName": "Studenten surprise box"
+      },
+      {
+        "title": "Uramaki Box C",
+        "text": "€10 korting, tijdelijk van €46,50 voor maar €36,50!",
+        "productId": "uramaki-mix-box-c",
+        "productName": "Uramaki mix box C"
+      },
+      {
+        "title": "Supremebox Actie",
+        "text": "Nu voor maar €39,95 ipv €47,95",
+        "productId": "supreme-box",
+        "productName": "Supreme box"
+      },
+      {
+        "title": "Ebi Sensation Box",
+        "text": "Nu voor maar €54,95 ipv €64,95",
+        "productId": null,
+        "productName": null
+      },
+      {
+        "title": "Crispy Box actie",
+        "text": "Nu voor maar €29,00 ipv €32,50",
+        "productId": "crispy-box",
+        "productName": "Crispy box"
+      }
+    ],
+    "groningen": [
+      {
+        "title": "Surprisebox Actie",
+        "text": "Nu voor maar €47,50 ipv €54,95",
+        "productId": "studenten-surprise-box",
+        "productName": "Studenten surprise box"
+      },
+      {
+        "title": "Uramaki Box C",
+        "text": "€10 korting, tijdelijk van €46,50 voor maar €36,50!",
+        "productId": "uramaki-mix-box-c",
+        "productName": "Uramaki mix box C"
+      },
+      {
+        "title": "Supremebox Actie",
+        "text": "Nu voor maar €39,95 ipv €47,95",
+        "productId": "supreme-box",
+        "productName": "Supreme box"
+      },
+      {
+        "title": "Ebi Sensation Box",
+        "text": "Nu voor maar €54,95 ipv €64,95",
+        "productId": null,
+        "productName": null
+      },
+      {
+        "title": "Crispy Box actie",
+        "text": "Nu voor maar €29,00 ipv €32,50",
+        "productId": "crispy-box",
+        "productName": "Crispy box"
+      }
+    ],
+    "haarlem": [
+      {
+        "title": "Surprisebox Actie",
+        "text": "Nu voor maar €47,50 ipv €54,95",
+        "productId": "studenten-surprise-box",
+        "productName": "Studenten surprise box"
+      },
+      {
+        "title": "Uramaki Box C",
+        "text": "€10 korting, tijdelijk van €46,50 voor maar €36,50!",
+        "productId": "uramaki-mix-box-c",
+        "productName": "Uramaki mix box C"
+      },
+      {
+        "title": "Supremebox Actie",
+        "text": "Nu voor maar €39,95 ipv €47,95",
+        "productId": "supreme-box",
+        "productName": "Supreme box"
+      },
+      {
+        "title": "Ebi Sensation Box",
+        "text": "Nu voor maar €54,95 ipv €64,95",
+        "productId": "ebi-sensation-box",
+        "productName": "Ebi Sensation box"
+      },
+      {
+        "title": "Crispy Box actie",
+        "text": "Nu voor maar €29,00 ipv €32,50",
+        "productId": "crispy-box",
+        "productName": "Crispy box"
+      }
+    ],
+    "harderwijk": [
+      {
+        "title": "Crispy Box actie",
+        "text": "Nu voor maar €29,00 ipv €32,50",
+        "productId": "crispy-box",
+        "productName": "Crispy box"
+      },
+      {
+        "title": "Ebi Sensation Box",
+        "text": "Nu voor maar €54,95 ipv €64,95",
+        "productId": "ebi-sensation-box",
+        "productName": "Ebi Sensation box"
+      },
+      {
+        "title": "Supremebox Actie",
+        "text": "Nu voor maar €39,95 ipv €47,95",
+        "productId": "supreme-box",
+        "productName": "Supreme box"
+      },
+      {
+        "title": "Uramaki Box C",
+        "text": "€10 korting, tijdelijk van €46,50 voor maar €36,50!",
+        "productId": "uramaki-mix-box-c",
+        "productName": "Uramaki mix box C"
+      },
+      {
+        "title": "Surprisebox Actie",
+        "text": "Nu voor maar €47,50 ipv €54,95",
+        "productId": "studenten-surprise-box",
+        "productName": "Studenten surprise box"
+      }
+    ],
+    "heemskerk": [
+      {
+        "title": "Surprisebox Actie",
+        "text": "Nu voor maar €47,50 ipv €54,95",
+        "productId": "studenten-surprise-box",
+        "productName": "Studenten surprise box"
+      },
+      {
+        "title": "Uramaki Box C",
+        "text": "€10 korting, tijdelijk van €46,50 voor maar €36,50!",
+        "productId": "uramaki-mix-box-c",
+        "productName": "Uramaki mix box C"
+      },
+      {
+        "title": "Supremebox Actie",
+        "text": "Nu voor maar €39,95 ipv €47,95",
+        "productId": "supreme-box",
+        "productName": "Supreme box"
+      },
+      {
+        "title": "Ebi Sensation Box",
+        "text": "Nu voor maar €54,95 ipv €64,95",
+        "productId": "ebi-sensation-box",
+        "productName": "Ebi Sensation box"
+      },
+      {
+        "title": "Crispy Box actie",
+        "text": "Nu voor maar €29,00 ipv €32,50",
+        "productId": "crispy-box",
+        "productName": "Crispy box"
+      }
+    ],
+    "leiden": [
+      {
+        "title": "Ebi Sensation Box",
+        "text": "Nu voor maar €54,95 ipv €64,95",
+        "productId": "ebi-sensation-box",
+        "productName": "Ebi Sensation box"
+      },
+      {
+        "title": "Supremebox Actie",
+        "text": "Nu voor maar €39,95 ipv €47,95",
+        "productId": "supreme-box",
+        "productName": "Supreme box"
+      },
+      {
+        "title": "Surprisebox Actie",
+        "text": "Nu voor maar €47,50 ipv €54,95",
+        "productId": "studenten-surprise-box",
+        "productName": "Studenten surprise box"
+      },
+      {
+        "title": "Uramaki Box C",
+        "text": "€10 korting, tijdelijk van €46,50 voor maar €36,50!",
+        "productId": "uramaki-mix-box-c",
+        "productName": "Uramaki mix box C"
+      }
+    ],
+    "maastricht": [
+      {
+        "title": "Surprisebox Actie",
+        "text": "Nu voor maar €47,50 ipv €54,95",
+        "productId": "studenten-surprise-box",
+        "productName": "Studenten surprise box"
+      },
+      {
+        "title": "Uramaki Box C",
+        "text": "€10 korting, tijdelijk van €46,50 voor maar €36,50!",
+        "productId": "uramaki-mix-box-c",
+        "productName": "Uramaki mix box C"
+      },
+      {
+        "title": "Supremebox Actie",
+        "text": "Nu voor maar €39,95 ipv €47,95",
+        "productId": "supreme-box",
+        "productName": "Supreme box"
+      },
+      {
+        "title": "Ebi Sensation Box",
+        "text": "Nu voor maar €54,95 ipv €64,95",
+        "productId": "ebi-sensation-box",
+        "productName": "Ebi Sensation box"
+      },
+      {
+        "title": "Crispy Box actie",
+        "text": "Nu voor maar €29,00 ipv €32,50",
+        "productId": "crispy-box",
+        "productName": "Crispy box"
+      }
+    ],
+    "naaldwijk": [
+      {
+        "title": "Surprisebox Actie",
+        "text": "Nu voor maar €47,50 ipv €54,95",
+        "productId": "studenten-surprise-box",
+        "productName": "Studenten surprise box"
+      },
+      {
+        "title": "Uramaki Box C",
+        "text": "€10 korting, tijdelijk van €46,50 voor maar €36,50!",
+        "productId": "uramaki-mix-box-c",
+        "productName": "Uramaki mix box C"
+      },
+      {
+        "title": "Supremebox Actie",
+        "text": "Nu voor maar €39,95 ipv €47,95",
+        "productId": "supreme-box",
+        "productName": "Supreme box"
+      },
+      {
+        "title": "Ebi Sensation Box",
+        "text": "Nu voor maar €54,95 ipv €64,95",
+        "productId": "ebi-sensation-box",
+        "productName": "Ebi Sensation box"
+      },
+      {
+        "title": "Crispy Box actie",
+        "text": "Nu voor maar €29,00 ipv €32,50",
+        "productId": "crispy-box",
+        "productName": "Crispy box"
+      }
+    ],
+    "nieuwegein": [
+      {
+        "title": "Surprisebox Actie",
+        "text": "Nu voor maar €47,50 ipv €54,95",
+        "productId": "studenten-surprise-box",
+        "productName": "Studenten surprise box"
+      },
+      {
+        "title": "Uramaki Box C",
+        "text": "€10 korting, tijdelijk van €46,50 voor maar €36,50!",
+        "productId": "uramaki-mix-box-c",
+        "productName": "Uramaki mix box C"
+      },
+      {
+        "title": "Supremebox Actie",
+        "text": "Nu voor maar €39,95 ipv €47,95",
+        "productId": "supreme-box",
+        "productName": "Supreme box"
+      },
+      {
+        "title": "Ebi Sensation Box",
+        "text": "Nu voor maar €54,95 ipv €64,95",
+        "productId": null,
+        "productName": null
+      },
+      {
+        "title": "Crispy Box actie",
+        "text": "Nu voor maar €29,00 ipv €32,50",
+        "productId": "crispy-box",
+        "productName": "Crispy box"
+      }
+    ],
+    "nijmegen": [
+      {
+        "title": "Surprisebox Actie",
+        "text": "Nu voor maar €47,50 ipv €54,95",
+        "productId": "studenten-surprise-box",
+        "productName": "Studenten surprise box"
+      },
+      {
+        "title": "Uramaki Box C",
+        "text": "€10 korting, tijdelijk van €46,50 voor maar €36,50!",
+        "productId": "uramaki-mix-box-c",
+        "productName": "Uramaki mix box C"
+      },
+      {
+        "title": "Supremebox Actie",
+        "text": "Nu voor maar €39,95 ipv €47,95",
+        "productId": "supreme-box",
+        "productName": "Supreme box"
+      },
+      {
+        "title": "Ebi Sensation Box",
+        "text": "Nu voor maar €54,95 ipv €64,95",
+        "productId": null,
+        "productName": null
+      },
+      {
+        "title": "Crispy Box actie",
+        "text": "Nu voor maar €29,00 ipv €32,50",
+        "productId": "crispy-box",
+        "productName": "Crispy box"
+      }
+    ],
+    "roosendaal": [
+      {
+        "title": "Surprisebox Actie",
+        "text": "Nu voor maar €47,50 ipv €54,95",
+        "productId": "studenten-surprise-box",
+        "productName": "Studenten surprise box"
+      },
+      {
+        "title": "Uramaki Box C",
+        "text": "€10 korting, tijdelijk van €46,50 voor maar €36,50!",
+        "productId": "uramaki-mix-box-c",
+        "productName": "Uramaki mix box C"
+      },
+      {
+        "title": "Supremebox Actie",
+        "text": "Nu voor maar €39,95 ipv €47,95",
+        "productId": "supreme-box",
+        "productName": "Supreme box"
+      },
+      {
+        "title": "Ebi Sensation Box",
+        "text": "Nu voor maar €54,95 ipv €64,95",
+        "productId": null,
+        "productName": null
+      },
+      {
+        "title": "Crispy Box actie",
+        "text": "Nu voor maar €29,00 ipv €32,50",
+        "productId": "crispy-box",
+        "productName": "Crispy box"
+      }
+    ],
+    "hillegersberg": [
+      {
+        "title": "Surprisebox Actie",
+        "text": "Nu voor maar €47,50 ipv €54,95",
+        "productId": "studenten-surprise-box",
+        "productName": "Studenten surprise box"
+      },
+      {
+        "title": "Uramaki Box C",
+        "text": "€10 korting, tijdelijk van €46,50 voor maar €36,50!",
+        "productId": "uramaki-mix-box-c",
+        "productName": "Uramaki mix box C"
+      },
+      {
+        "title": "Supremebox Actie",
+        "text": "Nu voor maar €39,95 ipv €47,95",
+        "productId": "supreme-box",
+        "productName": "Supreme box"
+      },
+      {
+        "title": "Ebi Sensation Box",
+        "text": "Nu voor maar €54,95 ipv €64,95",
+        "productId": "ebi-sensation-box",
+        "productName": "Ebi Sensation box"
+      },
+      {
+        "title": "Crispy Box actie",
+        "text": "Nu voor maar €29,00 ipv €32,50",
+        "productId": "crispy-box",
+        "productName": "Crispy box"
+      }
+    ],
+    "rotterdam": [
+      {
+        "title": "Surprisebox Actie",
+        "text": "Nu voor maar €47,50 ipv €54,95",
+        "productId": "studenten-surprise-box",
+        "productName": "Studenten surprise box"
+      },
+      {
+        "title": "Uramaki Box C",
+        "text": "€10 korting, tijdelijk van €46,50 voor maar €36,50!",
+        "productId": "uramaki-mix-box-c",
+        "productName": "Uramaki mix box C"
+      },
+      {
+        "title": "Supremebox Actie",
+        "text": "Nu voor maar €39,95 ipv €47,95",
+        "productId": "supreme-box",
+        "productName": "Supreme box"
+      },
+      {
+        "title": "Ebi Sensation Box",
+        "text": "Nu voor maar €54,95 ipv €64,95",
+        "productId": "ebi-sensation-box",
+        "productName": "Ebi Sensation box"
+      },
+      {
+        "title": "Crispy Box actie",
+        "text": "Nu voor maar €29,00 ipv €32,50",
+        "productId": "crispy-box",
+        "productName": "Crispy box"
+      }
+    ],
+    "rotterdamzuid": [
+      {
+        "title": "Surprisebox Actie",
+        "text": "Nu voor maar €47,50 ipv €54,95",
+        "productId": "studenten-surprise-box",
+        "productName": "Studenten surprise box"
+      },
+      {
+        "title": "Uramaki Box C",
+        "text": "€10 korting, tijdelijk van €46,50 voor maar €36,50!",
+        "productId": "uramaki-mix-box-c",
+        "productName": "Uramaki mix box C"
+      },
+      {
+        "title": "Supremebox Actie",
+        "text": "Nu voor maar €39,95 ipv €47,95",
+        "productId": "supreme-box",
+        "productName": "Supreme box"
+      },
+      {
+        "title": "Ebi Sensation Box",
+        "text": "Nu voor maar €54,95 ipv €64,95",
+        "productId": null,
+        "productName": null
+      },
+      {
+        "title": "Crispy Box actie",
+        "text": "Nu voor maar €29,00 ipv €32,50",
+        "productId": "crispy-box",
+        "productName": "Crispy box"
+      }
+    ],
+    "spijkenisse": [
+      {
+        "title": "Surprisebox Actie",
+        "text": "Nu voor maar €47,50 ipv €54,95",
+        "productId": "studenten-surprise-box",
+        "productName": "Studenten surprise box"
+      },
+      {
+        "title": "Uramaki Box C",
+        "text": "€10 korting, tijdelijk van €46,50 voor maar €36,50!",
+        "productId": "uramaki-mix-box-c",
+        "productName": "Uramaki mix box C"
+      },
+      {
+        "title": "Supremebox Actie",
+        "text": "Nu voor maar €39,95 ipv €47,95",
+        "productId": "supreme-box",
+        "productName": "Supreme box"
+      },
+      {
+        "title": "Ebi Sensation Box",
+        "text": "Nu voor maar €54,95 ipv €64,95",
+        "productId": null,
+        "productName": null
+      },
+      {
+        "title": "Crispy Box actie",
+        "text": "Nu voor maar €29,00 ipv €32,50",
+        "productId": "crispy-box",
+        "productName": "Crispy box"
+      }
+    ],
+    "tilburg": [
+      {
+        "title": "Crispy Box actie",
+        "text": "Nu voor maar €29,00 ipv €32,50",
+        "productId": "crispy-box",
+        "productName": "Crispy box"
+      },
+      {
+        "title": "Ebi Sensation Box",
+        "text": "Nu voor maar €54,95 ipv €64,95",
+        "productId": "ebi-sensation-box",
+        "productName": "Ebi Sensation box"
+      },
+      {
+        "title": "Supremebox Actie",
+        "text": "Nu voor maar €39,95 ipv €47,95",
+        "productId": "supreme-box",
+        "productName": "Supreme box"
+      },
+      {
+        "title": "Uramaki Box C",
+        "text": "€10 korting, tijdelijk van €46,50 voor maar €36,50!",
+        "productId": "uramaki-mix-box-c",
+        "productName": "Uramaki mix box C"
+      },
+      {
+        "title": "Surprisebox Actie",
+        "text": "Nu voor maar €47,50 ipv €54,95",
+        "productId": "studenten-surprise-box",
+        "productName": "Studenten surprise box"
+      }
+    ],
+    "utrecht": [
+      {
+        "title": "Surprisebox Actie",
+        "text": "Nu voor maar €47,50 ipv €54,95",
+        "productId": "studenten-surprise-box",
+        "productName": "Studenten surprise box"
+      },
+      {
+        "title": "Uramaki Box C",
+        "text": "€10 korting, tijdelijk van €46,50 voor maar €36,50!",
+        "productId": "uramaki-mix-box-c",
+        "productName": "Uramaki mix box C"
+      },
+      {
+        "title": "Supremebox Actie",
+        "text": "Nu voor maar €39,95 ipv €47,95",
+        "productId": "supreme-box",
+        "productName": "Supreme box"
+      },
+      {
+        "title": "Ebi Sensation Box",
+        "text": "Nu voor maar €54,95 ipv €64,95",
+        "productId": null,
+        "productName": null
+      },
+      {
+        "title": "Crispy Box actie",
+        "text": "Nu voor maar €29,00 ipv €32,50",
+        "productId": "crispy-box",
+        "productName": "Crispy box"
+      }
+    ],
+    "vlaardingen": [
+      {
+        "title": "Surprisebox Actie",
+        "text": "Nu voor maar €47,50 ipv €54,95",
+        "productId": "studenten-surprise-box",
+        "productName": "Studenten surprise box"
+      },
+      {
+        "title": "Uramaki Box C",
+        "text": "€10 korting, tijdelijk van €46,50 voor maar €36,50!",
+        "productId": "uramaki-mix-box-c",
+        "productName": "Uramaki mix box C"
+      },
+      {
+        "title": "Supremebox Actie",
+        "text": "Nu voor maar €39,95 ipv €47,95",
+        "productId": "supreme-box",
+        "productName": "Supreme box"
+      },
+      {
+        "title": "Ebi Sensation Box",
+        "text": "Nu voor maar €54,95 ipv €64,95",
+        "productId": "ebi-sensation-box",
+        "productName": "Ebi Sensation box"
+      },
+      {
+        "title": "Crispy Box actie",
+        "text": "Nu voor maar €29,00 ipv €32,50",
+        "productId": "crispy-box",
+        "productName": "Crispy box"
+      }
+    ],
+    "zoetermeer": [
+      {
+        "title": "Surprisebox Actie",
+        "text": "Nu voor maar €47,50 ipv €54,95",
+        "productId": "studenten-surprise-box",
+        "productName": "Studenten surprise box"
+      },
+      {
+        "title": "Uramaki Box C",
+        "text": "€10 korting, tijdelijk van €46,50 voor maar €36,50!",
+        "productId": "uramaki-mix-box-c",
+        "productName": "Uramaki mix box C"
+      },
+      {
+        "title": "Supremebox Actie",
+        "text": "Nu voor maar €39,95 ipv €47,95",
+        "productId": "supreme-box",
+        "productName": "Supreme box"
+      },
+      {
+        "title": "Ebi Sensation Box",
+        "text": "Nu voor maar €54,95 ipv €64,95",
+        "productId": "ebi-sensation-box",
+        "productName": "Ebi Sensation box"
+      },
+      {
+        "title": "Crispy Box actie",
+        "text": "Nu voor maar €29,00 ipv €32,50",
+        "productId": "crispy-box",
+        "productName": "Crispy box"
+      }
+    ]
+  }
+}

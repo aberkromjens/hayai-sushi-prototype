@@ -1,0 +1,1128 @@
+{
+  "checkedAt": "2026-11-30",
+  "source": "https://www.hayaisushi.nl/contact",
+  "locations": [
+    {
+      "slug": "alkmaar",
+      "name": "Alkmaar",
+      "title": "Hayai Alkmaar",
+      "street": "Gedempte Nieuwesloot 64",
+      "postalCode": "1811KT",
+      "city": "Alkmaar",
+      "phone": "072-3036628",
+      "email": "alkmaar@hayaisushi.nl",
+      "kvk": "99092166",
+      "lat": 52.6330034,
+      "lng": 4.7456257,
+      "hours": {
+        "delivery": {
+          "ma": "16:00-22:00",
+          "di": "12:00-22:05",
+          "wo": "12:00-22:00",
+          "do": "12:00-22:00",
+          "vr": "16:00-01:00",
+          "za": "12:30-01:00",
+          "zo": "12:30-22:00"
+        },
+        "takeaway": {
+          "ma": "16:00-22:00",
+          "di": "Gesloten",
+          "wo": "12:00-22:00",
+          "do": "12:00-22:00",
+          "vr": "16:00-22:00",
+          "za": "12:30-22:00",
+          "zo": "12:00-22:00"
+        }
+      },
+      "orderUrl": "https://www.hayaisushi.nl/bestellen/alkmaar",
+      "source": {
+        "url": "https://www.hayaisushi.nl/contact",
+        "menuUrl": "https://www.hayaisushi.nl/bestellen/alkmaar",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "slug": "almere",
+      "name": "Almere",
+      "title": "Hayai Almere",
+      "street": "Zadelmakerstraat 53",
+      "postalCode": "1315AN",
+      "city": "Almere",
+      "phone": "036-3031349",
+      "email": "almere@hayaisushi.nl",
+      "kvk": "867584890",
+      "lat": 52.3684096,
+      "lng": 5.216414,
+      "hours": {
+        "delivery": {
+          "ma": "12:20-22:00",
+          "di": "12:20-22:00",
+          "wo": "12:20-22:00",
+          "do": "12:20-24:00",
+          "vr": "12:20-24:00",
+          "za": "12:20-24:00",
+          "zo": "12:20-22:00"
+        },
+        "takeaway": {
+          "ma": "12:00-22:00",
+          "di": "12:00-22:00",
+          "wo": "12:00-22:00",
+          "do": "12:00-24:00",
+          "vr": "12:00-24:00",
+          "za": "12:00-24:00",
+          "zo": "12:00-22:00"
+        }
+      },
+      "orderUrl": "https://www.hayaisushi.nl/bestellen/almere",
+      "source": {
+        "url": "https://www.hayaisushi.nl/contact",
+        "menuUrl": "https://www.hayaisushi.nl/bestellen/almere",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "slug": "amsterdam-west",
+      "name": "Amsterdam West",
+      "title": "Hayai Amsterdam West",
+      "street": "Bos en Lommerweg 130H",
+      "postalCode": "1055ED",
+      "city": "Amsterdam",
+      "phone": "020-2800893",
+      "email": "amsterdamwest@hayaisushi.nl",
+      "kvk": "98098551",
+      "lat": 52.3814408,
+      "lng": 4.85526,
+      "hours": {
+        "delivery": {
+          "ma": "12:45-22:00",
+          "di": "12:45-22:00",
+          "wo": "12:45-22:00",
+          "do": "12:45-22:00",
+          "vr": "12:45-01:00",
+          "za": "12:45-01:00",
+          "zo": "12:45-24:00"
+        },
+        "takeaway": {
+          "ma": "12:45-22:00",
+          "di": "12:45-22:00",
+          "wo": "12:45-22:00",
+          "do": "12:45-22:00",
+          "vr": "12:45-01:00",
+          "za": "12:45-01:00",
+          "zo": "12:45-24:00"
+        }
+      },
+      "orderUrl": "https://www.hayaisushi.nl/bestellen/amsterdam-west",
+      "source": {
+        "url": "https://www.hayaisushi.nl/contact",
+        "menuUrl": "https://www.hayaisushi.nl/bestellen/amsterdam-west",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "slug": "amsterdam-zuid",
+      "name": "Amsterdam Zuid",
+      "title": "Hayai Amsterdam Zuid",
+      "street": "Rijnstraat 13H",
+      "postalCode": "1078PT",
+      "city": "Amsterdam",
+      "phone": "020-2357844",
+      "email": "amsterdam-zuid@hayaisushi.nl",
+      "kvk": "85543594",
+      "lat": 52.3483889,
+      "lng": 4.9047755,
+      "hours": {
+        "delivery": {
+          "ma": "15:30-23:45",
+          "di": "15:30-23:45",
+          "wo": "15:30-23:45",
+          "do": "15:30-23:45",
+          "vr": "15:30-23:45",
+          "za": "15:30-23:45",
+          "zo": "15:30-23:45"
+        },
+        "takeaway": {
+          "ma": "15:30-23:45",
+          "di": "15:30-23:45",
+          "wo": "15:30-23:45",
+          "do": "15:30-23:45",
+          "vr": "15:30-23:45",
+          "za": "15:30-23:45",
+          "zo": "15:30-23:45"
+        }
+      },
+      "orderUrl": "https://www.hayaisushi.nl/bestellen/amsterdam-zuid",
+      "source": {
+        "url": "https://www.hayaisushi.nl/contact",
+        "menuUrl": "https://www.hayaisushi.nl/bestellen/amsterdam-zuid",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "slug": "breda",
+      "name": "Breda",
+      "title": "Hayai Breda",
+      "street": "Reigerstraat 26",
+      "postalCode": "4811XB",
+      "city": "Breda",
+      "phone": "076-2090932",
+      "email": "breda@hayaisushi.nl",
+      "kvk": "81971745",
+      "lat": 51.5894776,
+      "lng": 4.774818,
+      "hours": {
+        "delivery": {
+          "ma": "14:00-23:00",
+          "di": "13:00-23:00",
+          "wo": "13:00-23:00",
+          "do": "13:00-23:00",
+          "vr": "13:00-23:00",
+          "za": "13:00-23:00",
+          "zo": "13:00-23:00"
+        },
+        "takeaway": {
+          "ma": "14:00-23:00",
+          "di": "13:00-23:00",
+          "wo": "13:00-23:00",
+          "do": "13:00-23:00",
+          "vr": "13:00-23:00",
+          "za": "14:00-23:00",
+          "zo": "14:00-23:00"
+        }
+      },
+      "orderUrl": "https://www.hayaisushi.nl/bestellen/breda",
+      "source": {
+        "url": "https://www.hayaisushi.nl/contact",
+        "menuUrl": "https://www.hayaisushi.nl/bestellen/breda",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "slug": "capelle",
+      "name": "Capelle aan den IJssel",
+      "title": "Hayai Capelle aan den IJssel",
+      "street": "Kanaalweg 30",
+      "postalCode": "2903LS",
+      "city": "Capelle aan den IJssel",
+      "phone": "010-3160531",
+      "email": "capelle@hayaisushi.nl",
+      "kvk": "92409148",
+      "lat": 51.9359457,
+      "lng": 4.5817243,
+      "hours": {
+        "delivery": {
+          "ma": "12:30-22:00",
+          "di": "12:30-22:00",
+          "wo": "12:30-22:00",
+          "do": "12:30-22:00",
+          "vr": "12:30-23:30",
+          "za": "12:30-23:30",
+          "zo": "12:25-22:00"
+        },
+        "takeaway": {
+          "ma": "12:30-22:00",
+          "di": "12:30-22:00",
+          "wo": "12:30-22:00",
+          "do": "12:30-22:00",
+          "vr": "12:30-22:00",
+          "za": "12:30-22:00",
+          "zo": "12:30-22:00"
+        }
+      },
+      "orderUrl": "https://www.hayaisushi.nl/bestellen/capelle",
+      "source": {
+        "url": "https://www.hayaisushi.nl/contact",
+        "menuUrl": "https://www.hayaisushi.nl/bestellen/capelle",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "slug": "delft",
+      "name": "Delft",
+      "title": "Hayai Delft",
+      "street": "Gasthuislaan 64",
+      "postalCode": "2611RB",
+      "city": "Delft",
+      "phone": "015-2061572",
+      "email": "delft@hayaisushi.nl",
+      "kvk": "95453504",
+      "lat": 52.0098289,
+      "lng": 4.3636077,
+      "hours": {
+        "delivery": {
+          "ma": "12:45-22:00",
+          "di": "12:45-22:00",
+          "wo": "12:45-22:00",
+          "do": "12:45-22:00",
+          "vr": "12:45-22:00",
+          "za": "12:45-22:00",
+          "zo": "12:45-22:00"
+        },
+        "takeaway": {
+          "ma": "12:45-22:00",
+          "di": "12:45-22:00",
+          "wo": "12:45-22:00",
+          "do": "12:45-22:00",
+          "vr": "12:45-22:00",
+          "za": "12:45-22:00",
+          "zo": "12:45-22:00"
+        }
+      },
+      "orderUrl": "https://www.hayaisushi.nl/bestellen/delft",
+      "source": {
+        "url": "https://www.hayaisushi.nl/contact",
+        "menuUrl": "https://www.hayaisushi.nl/bestellen/delft",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "slug": "denbosch",
+      "name": "Den Bosch",
+      "title": "Hayai Den Bosch",
+      "street": "Vughterstraat 109",
+      "postalCode": "5211 GA",
+      "city": "Den Bosch",
+      "phone": "073-3030447",
+      "email": "denbosch@hayaisushi.nl",
+      "kvk": "86571001",
+      "lat": 51.6865823,
+      "lng": 5.2989464,
+      "hours": {
+        "delivery": {
+          "ma": "13:00-23:00",
+          "di": "13:00-23:00",
+          "wo": "13:00-23:00",
+          "do": "15:00-23:00",
+          "vr": "13:00-23:00",
+          "za": "13:00-23:00",
+          "zo": "13:00-22:00"
+        },
+        "takeaway": {
+          "ma": "13:00-23:00",
+          "di": "13:00-23:00",
+          "wo": "13:00-23:00",
+          "do": "13:00-23:00",
+          "vr": "13:00-23:00",
+          "za": "13:00-23:00",
+          "zo": "13:00-22:00"
+        }
+      },
+      "orderUrl": "https://www.hayaisushi.nl/bestellen/denbosch",
+      "source": {
+        "url": "https://www.hayaisushi.nl/contact",
+        "menuUrl": "https://www.hayaisushi.nl/bestellen/denbosch",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "slug": "denhaag",
+      "name": "Den Haag",
+      "title": "Hayai Den Haag",
+      "street": "Denneweg 15",
+      "postalCode": "2514 CB",
+      "city": "Den Haag",
+      "phone": "070-4126979",
+      "email": "denhaag@hayaisushi.nl",
+      "kvk": "95453504",
+      "lat": 52.0850489,
+      "lng": 4.3127204,
+      "hours": {
+        "delivery": {
+          "ma": "12:45-22:00",
+          "di": "12:45-22:00",
+          "wo": "12:45-22:00",
+          "do": "12:45-22:00",
+          "vr": "12:45-22:00",
+          "za": "12:45-22:00",
+          "zo": "12:45-22:00"
+        }
+      },
+      "orderUrl": "https://www.hayaisushi.nl/bestellen/denhaag",
+      "source": {
+        "url": "https://www.hayaisushi.nl/contact",
+        "menuUrl": "https://www.hayaisushi.nl/bestellen/denhaag",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "slug": "dordrecht",
+      "name": "Dordrecht",
+      "title": "Hayai Dordrecht",
+      "street": "Van Oldenbarneveltplein 5",
+      "postalCode": "3317EP",
+      "city": "Dordrecht",
+      "phone": "078-3036878",
+      "email": "dordrecht@hayaisushi.nl",
+      "kvk": "42058361",
+      "lat": 51.7910106,
+      "lng": 4.662993,
+      "hours": {
+        "delivery": {
+          "ma": "12:45-22:00",
+          "di": "12:45-22:00",
+          "wo": "12:45-22:00",
+          "do": "12:45-22:00",
+          "vr": "12:45-22:00",
+          "za": "12:45-22:00",
+          "zo": "12:45-22:00"
+        },
+        "takeaway": {
+          "ma": "12:30-22:00",
+          "di": "12:30-22:00",
+          "wo": "12:30-22:00",
+          "do": "12:30-22:00",
+          "vr": "12:30-22:00",
+          "za": "12:30-22:00",
+          "zo": "12:30-22:00"
+        }
+      },
+      "orderUrl": "https://www.hayaisushi.nl/bestellen/dordrecht",
+      "source": {
+        "url": "https://www.hayaisushi.nl/contact",
+        "menuUrl": "https://www.hayaisushi.nl/bestellen/dordrecht",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "slug": "gouda",
+      "name": "Gouda",
+      "title": "Hayai Gouda",
+      "street": "Agnietenstraat 40",
+      "postalCode": "2801 HX",
+      "city": "Gouda",
+      "phone": "0182-748006",
+      "email": "gouda@hayaisushi.nl",
+      "kvk": "98648519",
+      "lat": 52.014267,
+      "lng": 4.7110287,
+      "hours": {
+        "delivery": {
+          "ma": "12:00-22:00",
+          "di": "12:00-22:00",
+          "wo": "12:00-22:00",
+          "do": "12:00-22:00",
+          "vr": "12:00-22:00",
+          "za": "12:00-22:00",
+          "zo": "12:00-22:00"
+        },
+        "takeaway": {
+          "ma": "12:00-22:00",
+          "di": "12:00-22:00",
+          "wo": "12:00-22:00",
+          "do": "12:00-22:00",
+          "vr": "12:00-22:00",
+          "za": "12:00-22:00",
+          "zo": "12:00-22:00"
+        }
+      },
+      "orderUrl": "https://www.hayaisushi.nl/bestellen/gouda",
+      "source": {
+        "url": "https://www.hayaisushi.nl/contact",
+        "menuUrl": "https://www.hayaisushi.nl/bestellen/gouda",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "slug": "groningen",
+      "name": "Groningen",
+      "title": "Hayai Groningen",
+      "street": "Nieuweweg 60",
+      "postalCode": "9711TH",
+      "city": "Groningen",
+      "phone": "050-3055236",
+      "email": "groningen@hayaisushi.nl",
+      "kvk": "96099461",
+      "lat": 53.2182248,
+      "lng": 6.5768476,
+      "hours": {
+        "delivery": {
+          "ma": "14:00-23:00",
+          "di": "14:00-23:00",
+          "wo": "14:00-23:00",
+          "do": "14:00-23:00",
+          "vr": "14:00-23:00",
+          "za": "14:00-23:00",
+          "zo": "14:00-23:00"
+        },
+        "takeaway": {
+          "ma": "12:45-23:00",
+          "di": "12:45-23:00",
+          "wo": "12:45-23:00",
+          "do": "12:45-23:00",
+          "vr": "12:45-23:00",
+          "za": "12:45-23:00",
+          "zo": "12:45-23:00"
+        }
+      },
+      "orderUrl": "https://www.hayaisushi.nl/bestellen/groningen",
+      "source": {
+        "url": "https://www.hayaisushi.nl/contact",
+        "menuUrl": "https://www.hayaisushi.nl/bestellen/groningen",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "slug": "haarlem",
+      "name": "Haarlem",
+      "title": "Hayai Haarlem",
+      "street": "Generaal Cronjéstraat 101",
+      "postalCode": "2021JD",
+      "city": "Haarlem",
+      "phone": "023-3031297",
+      "email": "haarlem@hayaisushi.nl",
+      "kvk": "98098101",
+      "lat": 52.3952224,
+      "lng": 4.6420721,
+      "hours": {
+        "delivery": {
+          "ma": "12:45-22:00",
+          "di": "12:45-22:00",
+          "wo": "12:45-22:00",
+          "do": "12:45-22:00",
+          "vr": "12:45-22:00",
+          "za": "12:45-22:00",
+          "zo": "12:45-22:00"
+        },
+        "takeaway": {
+          "ma": "12:00-22:00",
+          "di": "12:00-22:00",
+          "wo": "12:00-22:00",
+          "do": "12:00-22:00",
+          "vr": "12:00-22:00",
+          "za": "12:00-22:00",
+          "zo": "12:00-22:00"
+        }
+      },
+      "orderUrl": "https://www.hayaisushi.nl/bestellen/haarlem",
+      "source": {
+        "url": "https://www.hayaisushi.nl/contact",
+        "menuUrl": "https://www.hayaisushi.nl/bestellen/haarlem",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "slug": "harderwijk",
+      "name": "Harderwijk",
+      "title": "Hayai Sushi Harderwijk",
+      "street": "Stationsplein 2",
+      "postalCode": "3844 RK",
+      "city": "Harderwijk",
+      "phone": "",
+      "email": "harderwijk@hayaisushi.nl",
+      "kvk": "42114375",
+      "lat": 52.989141,
+      "lng": 6.2934043,
+      "hours": {
+        "delivery": {
+          "ma": "15:00-22:00",
+          "di": "12:00-22:00",
+          "wo": "12:00-22:00",
+          "do": "12:00-22:00",
+          "vr": "12:00-22:00",
+          "za": "12:00-22:00",
+          "zo": "12:00-22:00"
+        },
+        "takeaway": {
+          "ma": "15:00-22:00",
+          "di": "12:00-22:00",
+          "wo": "12:00-22:00",
+          "do": "12:00-22:00",
+          "vr": "12:00-22:00",
+          "za": "12:00-22:00",
+          "zo": "12:00-22:00"
+        }
+      },
+      "orderUrl": "https://www.hayaisushi.nl/bestellen/harderwijk",
+      "source": {
+        "url": "https://www.hayaisushi.nl/contact",
+        "menuUrl": "https://www.hayaisushi.nl/bestellen/harderwijk",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "slug": "heemskerk",
+      "name": "Heemskerk",
+      "title": "Hayai Heemskerk",
+      "street": "Europaplein 97",
+      "postalCode": "1966 WC",
+      "city": "Heemskerk",
+      "phone": "025-174 56 03",
+      "email": "heemskerk@hayaisushi.nl",
+      "kvk": "42129824",
+      "lat": 52.493864,
+      "lng": 4.6779859,
+      "hours": {
+        "delivery": {
+          "ma": "12:00-22:00",
+          "di": "12:00-22:00",
+          "wo": "12:00-22:00",
+          "do": "12:00-22:00",
+          "vr": "12:00-01:00",
+          "za": "12:00-22:00",
+          "zo": "12:00-22:00"
+        },
+        "takeaway": {
+          "ma": "12:00-22:00",
+          "di": "12:00-22:00",
+          "wo": "12:00-22:00",
+          "do": "12:00-22:00",
+          "vr": "12:00-22:00",
+          "za": "12:00-22:00",
+          "zo": "12:00-22:00"
+        }
+      },
+      "orderUrl": "https://www.hayaisushi.nl/bestellen/heemskerk",
+      "source": {
+        "url": "https://www.hayaisushi.nl/contact",
+        "menuUrl": "https://www.hayaisushi.nl/bestellen/heemskerk",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "slug": "leiden",
+      "name": "Leiden",
+      "title": "Hayai Leiden",
+      "street": "Morsweg 7",
+      "postalCode": "2312AA",
+      "city": "Leiden",
+      "phone": "071-3030732",
+      "email": "leiden@hayaisushi.nl",
+      "kvk": "99822202",
+      "lat": 52.1616162,
+      "lng": 4.4797728,
+      "hours": {
+        "delivery": {
+          "ma": "12:00-22:00",
+          "di": "12:00-22:00",
+          "wo": "12:00-22:00",
+          "do": "12:00-22:00",
+          "vr": "12:00-24:00",
+          "za": "12:00-24:00",
+          "zo": "12:00-24:00"
+        },
+        "takeaway": {
+          "ma": "12:30-22:00",
+          "di": "12:30-22:00",
+          "wo": "12:30-22:00",
+          "do": "12:30-24:00",
+          "vr": "12:30-24:00",
+          "za": "12:30-24:00",
+          "zo": "12:30-22:00"
+        }
+      },
+      "orderUrl": "https://www.hayaisushi.nl/bestellen/leiden",
+      "source": {
+        "url": "https://www.hayaisushi.nl/contact",
+        "menuUrl": "https://www.hayaisushi.nl/bestellen/leiden",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "slug": "maastricht",
+      "name": "Maastricht",
+      "title": "Hayai Maastricht",
+      "street": "Burgemeester Cortenstraat 21",
+      "postalCode": "6226GP",
+      "city": "Maastricht",
+      "phone": "043-205 7127",
+      "email": "maastricht@hayaisushi.nl",
+      "kvk": "95334076",
+      "lat": 50.8445615,
+      "lng": 5.7274152,
+      "hours": {
+        "delivery": {
+          "ma": "13:00-22:00",
+          "di": "13:00-22:00",
+          "wo": "13:00-22:00",
+          "do": "13:00-22:00",
+          "vr": "14:00-22:00",
+          "za": "13:00-22:00",
+          "zo": "15:00-22:00"
+        },
+        "takeaway": {
+          "ma": "14:00-22:00",
+          "di": "13:00-22:00",
+          "wo": "13:00-22:00",
+          "do": "13:00-22:00",
+          "vr": "14:00-22:00",
+          "za": "13:00-22:00",
+          "zo": "13:00-22:00"
+        }
+      },
+      "orderUrl": "https://www.hayaisushi.nl/bestellen/maastricht",
+      "source": {
+        "url": "https://www.hayaisushi.nl/contact",
+        "menuUrl": "https://www.hayaisushi.nl/bestellen/maastricht",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "slug": "naaldwijk",
+      "name": "Naaldwijk",
+      "title": "Hayai Naaldwijk",
+      "street": "Molenstraat 16",
+      "postalCode": "2671 EX",
+      "city": "Naaldwijk",
+      "phone": "017-4725482",
+      "email": "naaldwijk@hayaisushi.nl",
+      "kvk": "95166572",
+      "lat": 51.9941331,
+      "lng": 4.2067053,
+      "hours": {
+        "delivery": {
+          "ma": "12:00-22:00",
+          "di": "12:00-22:00",
+          "wo": "12:00-22:00",
+          "do": "12:00-22:00",
+          "vr": "12:00-22:00",
+          "za": "12:00-22:00",
+          "zo": "12:00-22:00"
+        },
+        "takeaway": {
+          "ma": "12:00-22:00",
+          "di": "12:00-22:00",
+          "wo": "12:00-22:00",
+          "do": "12:00-22:00",
+          "vr": "12:00-22:00",
+          "za": "12:00-22:00",
+          "zo": "12:00-22:00"
+        }
+      },
+      "orderUrl": "https://www.hayaisushi.nl/bestellen/naaldwijk",
+      "source": {
+        "url": "https://www.hayaisushi.nl/contact",
+        "menuUrl": "https://www.hayaisushi.nl/bestellen/naaldwijk",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "slug": "nieuwegein",
+      "name": "Nieuwegein",
+      "title": "Hayai Nieuwegein",
+      "street": "Rapenburgerschans 12",
+      "postalCode": "3432TP",
+      "city": "Nieuwegein",
+      "phone": "030-3031377",
+      "email": "nieuwegein@hayaisushi.nl",
+      "kvk": "97580538",
+      "lat": 52.0180217,
+      "lng": 5.0916066,
+      "hours": {
+        "delivery": {
+          "ma": "12:45-22:00",
+          "di": "12:45-21:55",
+          "wo": "12:30-22:00",
+          "do": "12:30-22:00",
+          "vr": "12:00-22:00",
+          "za": "12:00-22:00",
+          "zo": "12:00-22:00"
+        },
+        "takeaway": {
+          "ma": "12:00-22:00",
+          "di": "12:00-22:00",
+          "wo": "12:00-22:00",
+          "do": "12:00-22:00",
+          "vr": "12:00-22:00",
+          "za": "12:00-22:00",
+          "zo": "12:00-22:00"
+        }
+      },
+      "orderUrl": "https://www.hayaisushi.nl/bestellen/nieuwegein",
+      "source": {
+        "url": "https://www.hayaisushi.nl/contact",
+        "menuUrl": "https://www.hayaisushi.nl/bestellen/nieuwegein",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "slug": "nijmegen",
+      "name": "Nijmegen",
+      "title": "Hayai Nijmegen",
+      "street": "Bloemerstraat 86",
+      "postalCode": "6511 EM",
+      "city": "Nijmegen",
+      "phone": "024-212 0161",
+      "email": "nijmegen@hayaisushi.nl",
+      "kvk": "97710970",
+      "lat": 51.8453632,
+      "lng": 5.8612488,
+      "hours": {
+        "delivery": {
+          "ma": "12:30-24:00",
+          "di": "12:30-24:00",
+          "wo": "12:30-24:00",
+          "do": "12:30-24:00",
+          "vr": "15:00-01:00",
+          "za": "12:30-01:00",
+          "zo": "12:30-24:00"
+        },
+        "takeaway": {
+          "ma": "12:30-24:00",
+          "di": "12:30-24:00",
+          "wo": "12:30-24:00",
+          "do": "12:30-24:00",
+          "vr": "15:00-01:00",
+          "za": "12:30-01:00",
+          "zo": "12:30-24:00"
+        }
+      },
+      "orderUrl": "https://www.hayaisushi.nl/bestellen/nijmegen",
+      "source": {
+        "url": "https://www.hayaisushi.nl/contact",
+        "menuUrl": "https://www.hayaisushi.nl/bestellen/nijmegen",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "slug": "roosendaal",
+      "name": "Roosendaal",
+      "title": "Hayai Roosendaal",
+      "street": "Nieuwe Markt 64",
+      "postalCode": "4701 AK",
+      "city": "Roosendaal",
+      "phone": "0165-745464",
+      "email": "roosendaal@hayaisushi.nl",
+      "kvk": "87504324",
+      "lat": 51.5313058,
+      "lng": 4.4571654,
+      "hours": {
+        "delivery": {
+          "ma": "12:00-22:00",
+          "di": "12:00-22:00",
+          "wo": "12:00-22:00",
+          "do": "12:00-22:00",
+          "vr": "12:00-24:00",
+          "za": "12:00-24:00",
+          "zo": "12:00-22:00"
+        },
+        "takeaway": {
+          "ma": "12:30-23:00",
+          "di": "12:30-23:00",
+          "wo": "12:30-23:00",
+          "do": "12:30-23:00",
+          "vr": "12:30-24:00",
+          "za": "12:30-24:00",
+          "zo": "12:30-23:00"
+        }
+      },
+      "orderUrl": "https://www.hayaisushi.nl/bestellen/roosendaal",
+      "source": {
+        "url": "https://www.hayaisushi.nl/contact",
+        "menuUrl": "https://www.hayaisushi.nl/bestellen/roosendaal",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "slug": "rotterdam",
+      "name": "Rotterdam Centrum",
+      "title": "Hayai Rotterdam Centrum",
+      "street": "Goudsesingel 34",
+      "postalCode": "3011KC",
+      "city": "Rotterdam",
+      "phone": "010-3136922",
+      "email": "rotterdam@hayaisushi.nl",
+      "kvk": "95453504",
+      "lat": 51.9237452,
+      "lng": 4.4944061,
+      "hours": {
+        "delivery": {
+          "ma": "12:00-22:00",
+          "di": "12:00-22:00",
+          "wo": "12:00-22:00",
+          "do": "12:00-22:00",
+          "vr": "12:00-22:00",
+          "za": "12:00-22:00",
+          "zo": "12:00-22:00"
+        },
+        "takeaway": {
+          "ma": "12:00-22:00",
+          "di": "12:00-22:00",
+          "wo": "12:00-22:00",
+          "do": "12:00-22:00",
+          "vr": "12:00-22:00",
+          "za": "12:00-22:00",
+          "zo": "12:00-22:00"
+        }
+      },
+      "orderUrl": "https://www.hayaisushi.nl/bestellen/rotterdam",
+      "source": {
+        "url": "https://www.hayaisushi.nl/contact",
+        "menuUrl": "https://www.hayaisushi.nl/bestellen/rotterdam",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "slug": "hillegersberg",
+      "name": "Rotterdam Hillegersberg",
+      "title": "Hayai Rotterdam Hillegersberg",
+      "street": "Bergse Dorpstraat 28A",
+      "postalCode": "3054GD",
+      "city": "Rotterdam",
+      "phone": "010-3107991",
+      "email": "rotterdam-hillegersberg@hayaisushi.nl",
+      "kvk": "99543419",
+      "lat": 51.9559215,
+      "lng": 4.4941211,
+      "hours": {
+        "delivery": {
+          "ma": "12:00-22:00",
+          "di": "12:00-22:00",
+          "wo": "12:00-22:00",
+          "do": "12:00-22:00",
+          "vr": "12:00-24:00",
+          "za": "12:00-24:00",
+          "zo": "12:00-22:00"
+        },
+        "takeaway": {
+          "ma": "12:00-22:00",
+          "di": "12:00-22:00",
+          "wo": "12:00-22:00",
+          "do": "12:00-22:00",
+          "vr": "12:00-24:00",
+          "za": "12:00-24:00",
+          "zo": "12:00-22:00"
+        }
+      },
+      "orderUrl": "https://www.hayaisushi.nl/bestellen/hillegersberg",
+      "source": {
+        "url": "https://www.hayaisushi.nl/contact",
+        "menuUrl": "https://www.hayaisushi.nl/bestellen/hillegersberg",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "slug": "rotterdamzuid",
+      "name": "Rotterdam Zuid",
+      "title": "Hayai Rotterdam Zuid",
+      "street": "Dordtsestraatweg 581A",
+      "postalCode": "3075BB",
+      "city": "Rotterdam",
+      "phone": "010-3034927",
+      "email": "rotterdamzuid@hayaisushi.nl",
+      "kvk": "96170832",
+      "lat": 51.8830736,
+      "lng": 4.5029742,
+      "hours": {
+        "delivery": {
+          "ma": "12:00-24:00",
+          "di": "12:00-24:00",
+          "wo": "12:00-24:00",
+          "do": "12:00-24:00",
+          "vr": "12:00-24:00",
+          "za": "12:00-24:00",
+          "zo": "12:00-24:00"
+        },
+        "takeaway": {
+          "ma": "13:00-24:00",
+          "di": "13:00-24:00",
+          "wo": "13:00-24:00",
+          "do": "13:00-24:00",
+          "vr": "Gesloten",
+          "za": "13:00-24:00",
+          "zo": "13:00-24:00"
+        }
+      },
+      "orderUrl": "https://www.hayaisushi.nl/bestellen/rotterdamzuid",
+      "source": {
+        "url": "https://www.hayaisushi.nl/contact",
+        "menuUrl": "https://www.hayaisushi.nl/bestellen/rotterdamzuid",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "slug": "spijkenisse",
+      "name": "Spijkenisse",
+      "title": "Hayai Spijkenisse",
+      "street": "J.C. Sterrenburgstraat 157",
+      "postalCode": "3201 RB",
+      "city": "Spijkenisse",
+      "phone": "0181 - 44 25 44",
+      "email": "spijkenisse@hayaisushi.nl",
+      "kvk": "96747277",
+      "lat": 51.8465585,
+      "lng": 4.3328125,
+      "hours": {
+        "delivery": {
+          "ma": "12:00-22:00",
+          "di": "12:00-22:00",
+          "wo": "12:00-22:00",
+          "do": "12:00-22:00",
+          "vr": "12:00-22:00",
+          "za": "12:00-22:00",
+          "zo": "12:00-22:00"
+        },
+        "takeaway": {
+          "ma": "12:00-22:00",
+          "di": "12:00-22:00",
+          "wo": "12:00-22:00",
+          "do": "12:00-22:00",
+          "vr": "12:00-22:00",
+          "za": "12:00-22:00",
+          "zo": "12:00-22:00"
+        }
+      },
+      "orderUrl": "https://www.hayaisushi.nl/bestellen/spijkenisse",
+      "source": {
+        "url": "https://www.hayaisushi.nl/contact",
+        "menuUrl": "https://www.hayaisushi.nl/bestellen/spijkenisse",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "slug": "tilburg",
+      "name": "Tilburg",
+      "title": "Hayai Tilburg",
+      "street": "Besterdring 94",
+      "postalCode": "5014 HM",
+      "city": "Tilburg",
+      "phone": "",
+      "email": "tilburg@hayaisushi.nl",
+      "kvk": "42107685",
+      "lat": 51.5644223,
+      "lng": 5.0908499,
+      "hours": {
+        "delivery": {
+          "ma": "12:00-23:30",
+          "di": "12:00-23:30",
+          "wo": "12:00-23:30",
+          "do": "12:00-23:30",
+          "vr": "12:00-23:45",
+          "za": "12:00-23:45",
+          "zo": "12:00-23:15"
+        },
+        "takeaway": {
+          "ma": "12:00-23:00",
+          "di": "12:00-23:00",
+          "wo": "12:00-23:00",
+          "do": "12:00-23:00",
+          "vr": "12:00-23:00",
+          "za": "12:00-23:00",
+          "zo": "12:00-23:00"
+        }
+      },
+      "orderUrl": "https://www.hayaisushi.nl/bestellen/tilburg",
+      "source": {
+        "url": "https://www.hayaisushi.nl/contact",
+        "menuUrl": "https://www.hayaisushi.nl/bestellen/tilburg",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "slug": "utrecht",
+      "name": "Utrecht",
+      "title": "Hayai Utrecht",
+      "street": "Poortstraat 35",
+      "postalCode": "3572HC    ",
+      "city": "Utrecht",
+      "phone": "030-3030674",
+      "email": "utrecht@hayaisushi.nl",
+      "kvk": "96170840",
+      "lat": 52.0969421,
+      "lng": 5.1342325,
+      "hours": {
+        "delivery": {
+          "ma": "12:45-22:00",
+          "di": "12:45-22:00",
+          "wo": "12:45-22:00",
+          "do": "12:45-22:00",
+          "vr": "12:45-22:00",
+          "za": "12:45-22:00",
+          "zo": "12:45-22:00"
+        },
+        "takeaway": {
+          "ma": "12:45-22:00",
+          "di": "12:45-22:00",
+          "wo": "12:45-22:00",
+          "do": "12:45-22:00",
+          "vr": "12:45-22:00",
+          "za": "12:45-22:00",
+          "zo": "12:45-22:00"
+        }
+      },
+      "orderUrl": "https://www.hayaisushi.nl/bestellen/utrecht",
+      "source": {
+        "url": "https://www.hayaisushi.nl/contact",
+        "menuUrl": "https://www.hayaisushi.nl/bestellen/utrecht",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "slug": "vlaardingen",
+      "name": "Vlaardingen",
+      "title": "Hayai Vlaardingen",
+      "street": "Van Hogendorplaan 25A",
+      "postalCode": "3135BC",
+      "city": "Vlaardingen",
+      "phone": "010-3136263",
+      "email": "vlaardingen@hayaisushi.nl",
+      "kvk": "96825820",
+      "lat": 51.9192531,
+      "lng": 4.3568237,
+      "hours": {
+        "delivery": {
+          "ma": "12:00-22:00",
+          "di": "12:00-22:00",
+          "wo": "12:00-22:00",
+          "do": "12:00-22:00",
+          "vr": "12:00-22:00",
+          "za": "12:00-22:00",
+          "zo": "12:00-22:00"
+        },
+        "takeaway": {
+          "ma": "12:45-22:00",
+          "di": "12:45-22:00",
+          "wo": "12:45-23:45",
+          "do": "12:45-22:00",
+          "vr": "12:45-22:00",
+          "za": "12:00-22:00",
+          "zo": "12:45-22:00"
+        }
+      },
+      "orderUrl": "https://www.hayaisushi.nl/bestellen/vlaardingen",
+      "source": {
+        "url": "https://www.hayaisushi.nl/contact",
+        "menuUrl": "https://www.hayaisushi.nl/bestellen/vlaardingen",
+        "checkedAt": "2026-11-30"
+      }
+    },
+    {
+      "slug": "zoetermeer",
+      "name": "Zoetermeer",
+      "title": "Hayai Zoetermeer",
+      "street": "Oranjelaan 7",
+      "postalCode": "2712GA",
+      "city": "Zoetermeer",
+      "phone": "079-3033003",
+      "email": "zoetermeer@hayaisushi.nl",
+      "kvk": "99538687",
+      "lat": 52.0532929,
+      "lng": 4.494345,
+      "hours": {
+        "delivery": {
+          "ma": "12:00-23:00",
+          "di": "12:00-23:00",
+          "wo": "12:00-23:00",
+          "do": "12:00-23:00",
+          "vr": "12:00-23:59",
+          "za": "12:00-23:59",
+          "zo": "12:00-23:00"
+        },
+        "takeaway": {
+          "ma": "12:00-23:00",
+          "di": "12:00-23:00",
+          "wo": "12:00-23:00",
+          "do": "12:00-23:00",
+          "vr": "12:00-23:59",
+          "za": "13:00-23:59",
+          "zo": "13:00-23:00"
+        }
+      },
+      "orderUrl": "https://www.hayaisushi.nl/bestellen/zoetermeer",
+      "source": {
+        "url": "https://www.hayaisushi.nl/contact",
+        "menuUrl": "https://www.hayaisushi.nl/bestellen/zoetermeer",
+        "checkedAt": "2026-11-30"
+      }
+    }
+  ]
+}
