@@ -15,6 +15,16 @@
 | Alle hoofdroutes via fetch: statuscode, één H1, noindex | ✅ 12 routes 200, onbekende URL 404 |
 | Bugs gevonden en opgelost | Hero bleef in eindstand bij herstelde scrollpositie; render-lus op SEA-LP’s; vestigingsnaam Harderwijk |
 
+## Uitgevoerd na het V2-redesign (30-11-2026)
+| Test | Resultaat |
+|---|---|
+| Desktop 1440×900: hero (gelaagde typografie), manifest, 5 hoofdstukken (reveal, rotatie, exploded view, reassembly, kleurtransitie), menu-verkenning, acties, merkverhaal, footer | ✅ beoordeeld via screenshots; 5 fouten gevonden en opgelost (ITERATION-LOG V2-2 t/m V2-6) |
+| Mobiel 375×812: hero met CTA boven de vouw, lichte hoofdstukvariant | ✅; geen horizontale overflow (scrollWidth 375) |
+| Desktop: horizontale overflow | ✅ geen (scrollWidth 1440) |
+| Menupagina V2 (editorial kaarten, categoriekoppen) | ✅ visueel |
+| Fotoreeks-route met 12 testframes | ✅ canvas tekent frames in scène 02 |
+| Reduced motion V2 | ⚠️ niet in de browser getest; code slaat alle GSAP-scènes over en schakelt CSS-animaties uit |
+
 ## Nog niet uitgevoerd (team)
 | Test | Hoe |
 |---|---|

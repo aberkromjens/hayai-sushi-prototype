@@ -15,8 +15,8 @@ export const metadata: Metadata = {
 export default function MenuPage() {
   return (
     <div className="container-x pb-24 pt-28 lg:pt-32">
-      <p className="eyebrow text-knop">Menu</p>
-      <h1 className="mt-4 text-[clamp(3rem,8vw,6.5rem)]">Het menu.</h1>
+      <p className="tech text-grijs">Hayai Sushi — menukaart · {menuProducts.length} gerechten · {categories.length} categorieën</p>
+      <h1 className="display-x mt-4 text-[clamp(5rem,17vw,17rem)]">Het <span className="text-rood">menu.</span></h1>
       <p className="mt-4 max-w-2xl text-lg text-grijs">
         Bekijk alles meteen — kies pas een vestiging als je wilt bestellen. Prijzen en beschikbaarheid kunnen per vestiging verschillen.
         Menu gecontroleerd op {formatDateNL(CONTENT_CHECKED_AT)} bij alle {locations.length} vestigingen op hayaisushi.nl.
@@ -25,10 +25,10 @@ export default function MenuPage() {
         {/* Fallback = volledige server-gerenderde menukaart: leesbaar zonder JavaScript, voor zoekmachines en AI-crawlers (GEO). */}
         <Suspense
           fallback={categories.map((c) => (
-            <section key={c} className="mt-12" aria-labelledby={`ssr-${categorySlug(c)}`}>
-              <h2 id={`ssr-${categorySlug(c)}`} className="text-[clamp(2rem,4vw,3rem)]">{c}</h2>
+            <section key={c} className="mt-20" aria-labelledby={`ssr-${categorySlug(c)}`}>
+              <h2 id={`ssr-${categorySlug(c)}`} className="display-x border-b-2 border-nori pb-3 text-[clamp(3rem,7vw,6.5rem)]">{c}</h2>
               <div className="mt-6 grid grid-cols-1 gap-x-6 gap-y-10 min-[460px]:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
-                {productsInCategory(c).filter((p) => primaryCategory(p) === c).map((p) => <ProductCard key={p.id} product={p} />)}
+                {productsInCategory(c).filter((p) => primaryCategory(p) === c).map((p, i) => <ProductCard key={p.id} product={p} index={i} />)}
               </div>
             </section>
           ))}

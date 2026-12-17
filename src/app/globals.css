@@ -16,8 +16,10 @@
   --color-tempura: #d99a3d;     /* prototype-toevoeging: goudbruine tempura (niet in brandbook) */
   --color-grijs: #6b6b6b;       /* muted tekst (4,9:1 op wit) */
   --color-lijn: #ddd8d0;
+  --color-inkt: #141112;        /* V2: diepste stage-zwart voor cinematische scènes (afgeleid van nori) */
 
   --font-sans: var(--font-inter), ui-sans-serif, system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+  --font-display: var(--font-archivo), "Helvetica Neue", Arial Narrow, sans-serif;
 
   --radius-card: 12px;
   --radius-input: 16px;
@@ -105,6 +107,13 @@
   .prose-hayai a { @apply font-semibold underline decoration-2 underline-offset-4 hover:text-knop; }
 }
 
+/* Stage-masker met zwaartepunt lager: de zwarte bovenrand van de officiële foto's valt weg,
+   het bord met de rolls blijft. */
+.stage-mask-low {
+  -webkit-mask-image: radial-gradient(closest-side at 50% 60%, #000 52%, transparent 94%);
+  mask-image: radial-gradient(closest-side at 50% 60%, #000 52%, transparent 94%);
+}
+
 /* Product-"stage": foto's van Hayai hebben een donkere achtergrond.
    Een radiaal masker laat de randen in het donkere vlak oplossen. */
 .stage-mask {
@@ -135,3 +144,59 @@
     scroll-behavior: auto !important;
   }
 }
+
+/* ============================================================
+   V2 — art direction: condensed display, technische labels, lijnen
+   ============================================================ */
+.display-x {
+  font-family: var(--font-display);
+  font-weight: 900;
+  font-variation-settings: "wdth" 62;
+  text-transform: uppercase;
+  letter-spacing: -0.012em;
+  line-height: 0.8;
+}
+.display-x-wide { font-variation-settings: "wdth" 100; }
+.outline-text {
+  -webkit-text-fill-color: transparent; /* vulling weg, lijn = huidige tekstkleur */
+  -webkit-text-stroke: var(--stroke, 2px) currentColor;
+}
+@supports not (-webkit-text-stroke: 1px black) {
+  .outline-text { color: inherit; opacity: 0.35; }
+}
+.tech {
+  font-family: ui-monospace, "SF Mono", Menlo, monospace;
+  font-size: 0.6875rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  line-height: 1.4;
+}
+.rule-x { height: 1px; background: currentColor; opacity: 0.2; }
+.rule-y { width: 1px; background: currentColor; opacity: 0.2; }
+
+/* subtiel 12-koloms raster als grafisch element */
+.grid-lines {
+  background-image: linear-gradient(to right, currentColor 1px, transparent 1px);
+  background-size: calc(100% / 12) 100%;
+  opacity: 0.06;
+}
+
+/* neon-lichtbalk (referentie Envy Apple), alleen decoratief */
+.neon {
+  background: var(--color-rood);
+  box-shadow: 0 0 18px 4px color-mix(in srgb, var(--color-rood) 70%, transparent),
+              0 0 80px 20px color-mix(in srgb, var(--color-rood) 35%, transparent);
+  border-radius: 999px;
+}
+
+.mask-line { display: block; overflow: hidden; padding-bottom: 0.04em; }
+.mask-line > span { display: block; }
+
+@keyframes maskUp { from { transform: translateY(102%); } to { transform: none; } }
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+@keyframes rollIn {
+  from { transform: translate3d(18vw, 6vh, 0) rotate(-40deg) scale(0.7); opacity: 0; }
+  to { transform: none; opacity: 1; }
+}
+@keyframes drawRing { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+@keyframes floatY { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-1.2%); } }

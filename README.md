@@ -8,6 +8,10 @@ Schoolprototype voor **Smart Media Production (HvA), blok 2 Vibe Coding**. Een v
 
 ---
 
+## Versies
+- **V2 (huidig)** — art-directed redesign: gelaagde hero, vijf roll-hoofdstukken met exploded view, horizontale menu-verkenning, campagne-acties, editorial menu. Zie `docs/MOTION-DESIGN.md`.
+- **V1** — herstelpunt: `git checkout v1.0`.
+
 ## Wat zit erin
 
 | Onderdeel | Route |

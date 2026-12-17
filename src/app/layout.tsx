@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Inter } from "next/font/google";
+import { Archivo, Inter } from "next/font/google";
 import "./globals.css";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
@@ -10,6 +10,8 @@ import { SITE } from "@/lib/site";
 import { locations } from "@/lib/content";
 
 const inter = Inter({ subsets: ["latin"], weight: ["400", "500", "600", "800", "900"], variable: "--font-inter", display: "swap" });
+// V2: condensed display (Archivo, variabele breedte-as). Brandbook schrijft Inter voor; condensed display is een bewuste V2-keuze (masterprompt V2).
+const archivo = Archivo({ subsets: ["latin"], axes: ["wdth"], variable: "--font-archivo", display: "swap" });
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
@@ -29,7 +31,7 @@ export const viewport: Viewport = { themeColor: "#231f20", width: "device-width"
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="nl" className={inter.variable}>
+    <html lang="nl" className={`${inter.variable} ${archivo.variable}`}>
       <body>
         <CartProvider>
           <Header />

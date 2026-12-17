@@ -1,71 +1,82 @@
 import Link from "next/link";
+import { ArrowUpRight } from "lucide-react";
 import { Logo } from "./Logo";
+import { BrushRing } from "./ui";
 import { locations, CONTENT_CHECKED_AT } from "@/lib/content";
 import { SITE, PROTOTYPE_NOTICE } from "@/lib/site";
 import { formatDateNL } from "@/lib/format";
 
+/** Footer V2 — onderdeel van de merkbeleving: gigantische naam, editorial kolommen, lijnen. */
 export function Footer() {
+  const col = "space-y-2 text-[0.95rem] font-semibold";
   return (
-    <footer className="on-dark bg-nori text-white">
-      <div className="container-x grid gap-12 py-16 lg:grid-cols-[1.1fr_2fr] lg:py-20">
-        <div>
-          <div className="w-[140px]"><Logo variant="dark" /></div>
-          <p className="mt-6 max-w-sm text-white/75">
-            Sushi, poké bowls en meer — bezorgen of afhalen bij {locations.length} vestigingen in Nederland.
-          </p>
-          <div className="mt-6 flex flex-wrap gap-3">
-            <a className="btn btn-ghost-light btn-sm" href={SITE.appStore} rel="noopener noreferrer" target="_blank">App Store</a>
-            <a className="btn btn-ghost-light btn-sm" href={SITE.playStore} rel="noopener noreferrer" target="_blank">Google Play</a>
+    <footer className="on-dark relative overflow-hidden bg-inkt text-white">
+      <BrushRing aria-hidden className="pointer-events-none absolute -right-[12vw] top-[-10vw] w-[48vw] text-rood/25" strokeWidth={3} />
+      <div className="relative px-5 pt-20 sm:px-8 md:px-[4vw] md:pt-28">
+        <div className="grid gap-12 border-t border-white/15 pt-10 md:grid-cols-12">
+          <div className="md:col-span-4">
+            <div className="w-[120px]"><Logo variant="dark" /></div>
+            <p className="mt-6 max-w-xs text-white/70">Sushi, poké bowls en meer — bezorgen of afhalen bij {locations.length} vestigingen in Nederland.</p>
+            <Link href="/vestigingen" className="btn btn-primary mt-6">Bestel nu</Link>
           </div>
-          <ul className="mt-6 flex gap-5 text-sm font-semibold text-white/80">
-            <li><a className="link-underline" href={SITE.instagram} rel="noopener noreferrer" target="_blank">Instagram</a></li>
-            <li><a className="link-underline" href={SITE.facebook} rel="noopener noreferrer" target="_blank">Facebook</a></li>
-          </ul>
-        </div>
-
-        <div className="grid gap-10 sm:grid-cols-3">
-          <div>
-            <h2 className="eyebrow text-white/60">Bestellen</h2>
-            <ul className="mt-4 space-y-2 font-semibold">
+          <nav aria-label="Footer — bestellen" className="md:col-span-2">
+            <h2 className="tech text-white/50">Bestellen</h2>
+            <ul className={`mt-4 ${col}`}>
               <li><Link className="link-underline" href="/menu">Menu</Link></li>
               <li><Link className="link-underline" href="/acties">Acties</Link></li>
-              <li><Link className="link-underline" href="/vestigingen">Alle vestigingen</Link></li>
+              <li><Link className="link-underline" href="/vestigingen">Vestigingen</Link></li>
               <li><Link className="link-underline" href="/catering">Catering</Link></li>
               <li><Link className="link-underline" href="/allergenen">Allergenen</Link></li>
-              <li><a className="link-underline" href={SITE.official.account} rel="noopener noreferrer" target="_blank">Account (officiële site)</a></li>
+              <li><a className="link-underline" href={SITE.official.account} rel="noopener noreferrer" target="_blank">Account</a></li>
             </ul>
-          </div>
-          <div>
-            <h2 className="eyebrow text-white/60">Hayai</h2>
-            <ul className="mt-4 space-y-2 font-semibold">
-              <li><Link className="link-underline" href="/over-hayai">Over Hayai Sushi</Link></li>
-              <li><Link className="link-underline" href="/werken-bij">Werken bij Hayai</Link></li>
+          </nav>
+          <nav aria-label="Footer — Hayai" className="md:col-span-2">
+            <h2 className="tech text-white/50">Hayai</h2>
+            <ul className={`mt-4 ${col}`}>
+              <li><Link className="link-underline" href="/over-hayai">Over Hayai</Link></li>
+              <li><Link className="link-underline" href="/werken-bij">Werken bij</Link></li>
               <li><Link className="link-underline" href="/franchise">Franchise</Link></li>
               <li><Link className="link-underline" href="/contact">Contact &amp; FAQ</Link></li>
+              <li><Link className="link-underline" href="/en" hrefLang="en">English</Link></li>
             </ul>
-            <h2 className="eyebrow mt-8 text-white/60">Juridisch</h2>
+            <h2 className="tech mt-8 text-white/50">Juridisch</h2>
             <ul className="mt-4 space-y-2 text-sm font-semibold">
-              <li><Link className="link-underline" href="/voorwaarden">Algemene voorwaarden</Link></li>
-              <li><Link className="link-underline" href="/privacy">Privacyverklaring</Link></li>
+              <li><Link className="link-underline" href="/voorwaarden">Voorwaarden</Link></li>
+              <li><Link className="link-underline" href="/privacy">Privacy</Link></li>
               <li><Link className="link-underline" href="/cookies">Cookies</Link></li>
             </ul>
-          </div>
-          <div>
-            <h2 className="eyebrow text-white/60">Sushi bestellen in</h2>
-            <ul className="mt-4 columns-2 gap-4 space-y-1.5 text-sm text-white/80 sm:columns-1 lg:columns-2">
+          </nav>
+          <nav aria-label="Footer — sushi bestellen per stad" className="md:col-span-4">
+            <h2 className="tech text-white/50">Sushi bestellen in</h2>
+            <ul className="mt-4 columns-2 gap-6 text-sm text-white/75 sm:columns-3">
               {locations.map((l) => (
-                <li key={l.slug} className="break-inside-avoid">
-                  <Link className="link-underline" href={`/vestigingen/${l.slug}`}>{l.name}</Link>
-                </li>
+                <li key={l.slug} className="mb-1.5 break-inside-avoid"><Link className="link-underline" href={`/vestigingen/${l.slug}`}>{l.name}</Link></li>
               ))}
             </ul>
+          </nav>
+        </div>
+
+        <div className="mt-14 flex flex-wrap items-center justify-between gap-4 border-t border-white/15 py-6">
+          <div className="flex flex-wrap gap-3">
+            <a className="btn btn-ghost-light btn-sm" href={SITE.appStore} rel="noopener noreferrer" target="_blank" data-event="app_download_click">App Store <ArrowUpRight size={14} aria-hidden /></a>
+            <a className="btn btn-ghost-light btn-sm" href={SITE.playStore} rel="noopener noreferrer" target="_blank" data-event="app_download_click">Google Play <ArrowUpRight size={14} aria-hidden /></a>
           </div>
+          <ul className="tech flex gap-6 text-white/70">
+            <li><a className="hover:text-white" href={SITE.instagram} rel="noopener noreferrer" target="_blank">Instagram</a></li>
+            <li><a className="hover:text-white" href={SITE.facebook} rel="noopener noreferrer" target="_blank">Facebook</a></li>
+          </ul>
         </div>
       </div>
-      <div className="border-t border-white/10">
-        <div className="container-x flex flex-col gap-2 py-6 text-xs text-white/60 sm:flex-row sm:justify-between">
+
+      {/* gigantische naam als afsluiter (typografisch, het logo zelf blijft onaangetast) */}
+      <p aria-hidden className="display-x select-none whitespace-nowrap px-[1vw] text-center text-[21.5vw] leading-[0.78] text-white">
+        Hayai <span className="text-rood">Sushi</span>
+      </p>
+
+      <div className="relative border-t border-white/10 px-5 py-5 sm:px-8 md:px-[4vw]">
+        <div className="tech flex flex-col gap-2 text-white/50 md:flex-row md:justify-between">
           <p>{PROTOTYPE_NOTICE}</p>
-          <p>Menu- en vestigingsdata gecontroleerd op {formatDateNL(CONTENT_CHECKED_AT)} · bron: hayaisushi.nl</p>
+          <p>Data gecontroleerd {formatDateNL(CONTENT_CHECKED_AT)} · bron hayaisushi.nl</p>
         </div>
       </div>
     </footer>

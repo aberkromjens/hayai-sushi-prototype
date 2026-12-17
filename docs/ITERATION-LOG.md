@@ -7,8 +7,21 @@ Alleen wat daadwerkelijk is gebeurd. Eerdere prompts van het team (vóór deze s
 **Kern:** volledige website bouwen, *The Art of the Roll*, strikte bronnauwkeurigheid, SEO/SEA/GEO, aanbevelingsprototype, 17 docs.
 **Resultaat:** deze codebase + documentatie.
 
-## Promptiteratie 2 — door het team in te vullen
-*(bijv. feedback na eerste review: welke prompt, wat veranderde er, waarom)*
+## Promptiteratie 2 — Masterprompt V2 (30-11-2026)
+**Aanleiding (team):** versie 1 voelde “te standaard, te voorspelbaar, te veel als een conventionele restaurantwebsite die door AI is gegenereerd”.
+**Input:** “MASTER PROMPT V2 — From standard website to award-worthy digital experience” + 3 referentievideo’s (Nothing Stays Still, wearebrand.io, Envy Apple).
+**Wat veranderde:** Git-herstelpunt `v1.0`; nieuwe display-typografie; hero, Art of the Roll (5 scènes × 5 hoofdstukken), manifest, menu-verkenning, acties, merkverhaal, footer en menupagina opnieuw ontworpen; asset-manifest + Gemini-prompts.
+**Waarom:** van “goede restaurantwebsite” naar een art-directed productervaring, met behoud van alle geverifieerde data en functies.
+
+| # | Probleem / inzicht (V2) | Beslissing |
+|---|---|---|
+| V2-1 | Video’s niet te lezen met JXA/AVFoundation (geen ffmpeg) | Frames via een tijdelijke browserpagina (canvas) bekeken; kopieën verwijderd |
+| V2-2 | `.outline-text` was onzichtbaar (`color: transparent` maakte ook de lijn transparant) | `-webkit-text-fill-color: transparent` |
+| V2-3 | Zwarte bovenrand van de officiële foto’s vormde een ‘gat’ | Masker met zwaartepunt lager + object-position op het bord |
+| V2-4 | Product stond te laag: GSAP zette `translate: none` over Tailwinds centreer-translate | Positie- en animatielaag gescheiden |
+| V2-5 | Titel botste met labels; ingrediëntenlijst overlapte de gecentreerde titel | Titel lager, ingrediënten in 2 kolommen onderaan, uitfaden bij reassembly |
+| V2-6 | Categorienaam “Vegetarische boxen” viel buiten het paneel | Kleinere schaal + afbreken |
+| V2-7 | Fotoreeks-route (`assets.sequence`) zou ongetest zijn | Getest met 12 tijdelijke testframes; daarna verwijderd |
 
 ## Promptiteratie 3 — door het team in te vullen
 

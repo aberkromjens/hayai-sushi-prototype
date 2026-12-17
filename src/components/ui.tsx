@@ -58,35 +58,36 @@ export function PriceTag({ product, location }: { product: Product; location?: s
   return product.priceMin === product.priceMax ? <>{formatPrice(product.priceMin)}</> : <>vanaf {formatPrice(product.priceMin)}</>;
 }
 
-export function ProductCard({ product, location, priority = false }: { product: Product; location?: string | null; priority?: boolean }) {
+/** Productkaart V2 — editorial: fotografie + typografie bepalen de hiërarchie, geen "SaaS-kaartjes". */
+export function ProductCard({ product, location, priority = false, index }: { product: Product; location?: string | null; priority?: boolean; index?: number }) {
   const unavailable = location ? !product.availableAt.includes(location) : false;
   return (
-    <article className={`group relative flex flex-col ${unavailable ? "opacity-50" : ""}`}>
+    <article className={`group relative flex flex-col border-t border-nori/80 pt-3 ${unavailable ? "opacity-45" : ""}`}>
+      <div className="mb-3 flex items-center justify-between">
+        <span className="tech text-grijs">{index != null ? String(index + 1).padStart(2, "0") : primaryCategory(product)}</span>
+        <span className="tech text-grijs">{product.pieces ? `${product.pieces} stuks` : product.unit ?? ""}</span>
+      </div>
       <Link href={`/menu/${product.id}`} className="block">
-        <div className="relative aspect-[3/2] overflow-hidden rounded-[12px] bg-nori">
+        <div className="relative aspect-[4/3] overflow-hidden bg-inkt">
           {product.imageSmall ? (
             <Image
               src={product.image ?? product.imageSmall}
               alt={`${product.name} — productfoto Hayai Sushi`}
               fill
-              sizes="(min-width:1280px) 300px, (min-width:768px) 33vw, 50vw"
+              sizes="(min-width:1280px) 25vw, (min-width:768px) 33vw, 50vw"
               priority={priority}
               className="object-cover transition-transform duration-700 ease-[var(--ease-hayai)] group-hover:scale-[1.06]"
             />
           ) : (
-            <div className="flex h-full items-center justify-center p-4 text-center text-sm font-semibold text-white/60">Geen productfoto op de bron</div>
+            <div className="tech flex h-full items-center justify-center p-4 text-center text-white/50">Geen productfoto op de bron</div>
           )}
-          {product.pieces && (
-            <span className="absolute left-3 top-3 rounded-full bg-white/95 px-2.5 py-1 text-xs font-extrabold text-nori">{product.pieces} st.</span>
-          )}
+          <span aria-hidden className="absolute inset-x-0 bottom-0 h-[3px] origin-left scale-x-0 bg-rood transition-transform duration-500 group-hover:scale-x-100" />
         </div>
-        <h3 className="mt-3 text-lg font-extrabold leading-tight tracking-tight">
-          <span className="link-underline">{product.name}</span>
-        </h3>
+        <h3 className="display-x mt-4 text-[clamp(1.7rem,2.3vw,2.3rem)] leading-[0.85]">{product.name}</h3>
       </Link>
-      <p className="mt-1 line-clamp-2 text-sm text-grijs">{product.description.join(" · ") || primaryCategory(product)}</p>
-      <div className="mt-auto flex items-center justify-between gap-3 pt-3">
-        <span className="text-base font-extrabold"><PriceTag product={product} location={location} /></span>
+      <p className="mt-2 line-clamp-2 text-sm text-grijs">{product.description.map((l) => l.replace(/^-\s*/, "")).join(" · ") || primaryCategory(product)}</p>
+      <div className="mt-auto flex items-end justify-between gap-3 pt-4">
+        <span className="display-x text-[1.9rem] leading-none"><PriceTag product={product} location={location} /></span>
         {!unavailable && <AddToCartButton id={product.id} name={product.name} compact />}
       </div>
     </article>

@@ -141,15 +141,19 @@ export function MenuExplorer() {
 
       {ranked ? (
         <section aria-labelledby="pref-title" className="mt-8">
-          <h2 id="pref-title" className="text-3xl">Misschien iets voor jou</h2>
+          <h2 id="pref-title" className="display-x text-[clamp(2.6rem,5vw,4.5rem)]">Misschien iets voor jou</h2>
           <p className="mt-1 text-sm text-grijs">Gesorteerd op overeenkomst met: {prefs.map((p) => FEATURE_LABEL[p]).join(", ")}.</p>
           <Grid items={ranked} location={location} />
           {ranked.length === 0 && <Empty />}
         </section>
       ) : grouped.length ? (
         grouped.map((g) => (
-          <section key={g.cat} aria-labelledby={`cat-${categorySlug(g.cat)}`} className="mt-12 scroll-mt-40">
-            <h2 id={`cat-${categorySlug(g.cat)}`} className="text-[clamp(2rem,4vw,3rem)]">{g.cat}</h2>
+          <section key={g.cat} aria-labelledby={`cat-${categorySlug(g.cat)}`} className="mt-20 scroll-mt-40">
+            <div className="flex items-end gap-4 border-b-2 border-nori pb-3">
+              <span className="tech pb-2 text-rood">{String(categories.indexOf(g.cat as (typeof categories)[number]) + 1).padStart(2, "0")}</span>
+              <h2 id={`cat-${categorySlug(g.cat)}`} className="display-x text-[clamp(3rem,7vw,6.5rem)]">{g.cat}</h2>
+              <span className="tech ml-auto pb-2 text-grijs">{g.items.length} gerechten</span>
+            </div>
             <Grid items={g.items} location={location} />
           </section>
         ))
@@ -162,9 +166,9 @@ export function MenuExplorer() {
 
 function Grid({ items, location }: { items: Product[]; location: string | null }) {
   return (
-    <div className="mt-6 grid grid-cols-1 gap-x-6 gap-y-10 min-[460px]:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
-      {items.map((p) => (
-        <ProductCard key={p.id} product={p} location={location} />
+    <div className="mt-8 grid grid-cols-1 gap-x-6 gap-y-14 min-[460px]:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+      {items.map((p, i) => (
+        <ProductCard key={p.id} product={p} location={location} index={i} />
       ))}
     </div>
   );
